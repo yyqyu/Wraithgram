@@ -89,7 +89,7 @@ jobs:
           WG_BAZEL_CACHE: ""
           WG_BUILD_LOG: ${{ runner.temp }}/wg-build.log
           BUILD_NUMBER: ${{ inputs.build_number }}
-        run: build-system/WGBuildResign.sh "$BUILD_NUMBER"
+        run: build-system/WGBuildResign.sh "$BUILD_NUMBER" --disableExtensions
 
       - name: Upload the IPA
         uses: actions/upload-artifact@v4
